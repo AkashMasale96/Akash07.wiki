@@ -46,16 +46,29 @@ service apache2 status
 
 service apache2 stop
 
-3.20pm=time 
+### ## 3.20pm=time 
 
-The top-level directory is the root filesystem and contains all of the files required to boot the operating system before other filesystems are mounted, as well as the files required to boot the other filesystems. After boot, all of the other filesystems are mounted at standard mount points as subdirectories of the root
+/ =  The top-level directory is the root filesystem and contains all of the files required to boot the operating system before other filesystems are mounted, as well as the files required to boot the other filesystems. After boot, all of the other filesystems are mounted at standard mount points as subdirectories of the root
 
-Contains essential command binaries.
+/bin = Contains essential command binaries.
 
-Consists of the static bootloader, kernel executable, and files required to boot the Linux OS.
+/boot = Consists of the static bootloader, kernel executable, and files required to boot the Linux OS.
 
-Contains device files to facilitate access to every hardware device attached to the system. I
+/div = Contains device files to facilitate access to every hardware device attached to the system. I
 
-Local system configuration files. Configuration files for installed applications may be saved here as well.
+/etc = Local system configuration files. Configuration files for installed applications may be saved here as well.
 
-Each user on the system has a subdirectory here for storage.
+/home = Each user on the system has a subdirectory here for storage.
+
+/media = Shared library files that are required for system boot.
+
+/opt = 
+External removable media devices such as USB drives are mounted  
+
+Temporary mount point for regular filesystems.
+
+/root = Optional files such as third-party tools can be saved here.
+
+/sbin = This directory contains executables administration/system files).
+
+
