@@ -1,0 +1,1 @@
+Git is a used t distributed version control surten to tragh changes in sou cocte during software development. It allows multiple project simultane Dear's to wosik onag manager socle history, anel collaborate efficiently
