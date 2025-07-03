@@ -29,3 +29,33 @@ docker swarm init-advertise-add9-192.168.0.13
 docker swarm join --token
 
 SWMTKN 1-621 7066x8158nnvqu5ce7hv665dntyr5mhv6apsw7ti665 sdntyr5mhv6apws7t b21t-62ezmw641rg04hr61cgoqjko.192.168.0.13:2377
+
+Storm breaker
+/home/tenet/
+[/home/tenet/]
+cd/var/www/html
+[/vat/www/html]
+step 3 
+system start apache2
+step 4
+ifconfig
+step 5
+system stop apache2
+
+service apache2 status 
+
+service apache2 stop
+
+3.20pm=time 
+
+The top-level directory is the root filesystem and contains all of the files required to boot the operating system before other filesystems are mounted, as well as the files required to boot the other filesystems. After boot, all of the other filesystems are mounted at standard mount points as subdirectories of the root
+
+Contains essential command binaries.
+
+Consists of the static bootloader, kernel executable, and files required to boot the Linux OS.
+
+Contains device files to facilitate access to every hardware device attached to the system. I
+
+Local system configuration files. Configuration files for installed applications may be saved here as well.
+
+Each user on the system has a subdirectory here for storage.
