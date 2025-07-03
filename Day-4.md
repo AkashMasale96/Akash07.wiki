@@ -12,4 +12,5 @@ A container is a lightweight, portable, and  isolated environment that runs a pi
 
 
 Hypervisor
+
 A hypervisor (also called a virtual machine monitor or (VMs) is a software layer that enables the creations and management of virtual machines (vms) allocating physical resources to each VM.
