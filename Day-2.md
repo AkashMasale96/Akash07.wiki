@@ -2,5 +2,4 @@ DevOps, Docker is a platform that utilizes containerization to package and deplo
 
 
 
-
 "C:\Users\KLE PC 6\Pictures\Screenshots\Screenshot 2025-07-01 114625.png"
