@@ -32,6 +32,7 @@ size and security.
 GitHub Actions Basics
 
 Docker Deployment Methods
+
 🟢🔵Blue-Green Deployment
 Maintains two environments (Blue and Green). One is live while the other is idle. You
 deploy to the idle one and switch traffic to it once verified, ensuring zero downtime.
